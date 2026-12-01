@@ -2,7 +2,7 @@ Anthony Awad — Selected Projects
 New York Institute of Technology | Computer Science, AI concentration | Business minor
 GitHub: https://github.com/anthonyawad-ny
 
-Fixly
+Fixly — In progress
 Senior team project for a two-sided services marketplace. I work on backend development
 and the API specification. For the proof of concept, I built the FastAPI endpoint
 that reads a database record and returns it to the mobile app.

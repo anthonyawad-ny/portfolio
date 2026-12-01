@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Anthony Awad’s portfolio of backend engineering, applied AI, and algorithm projects.">
+<title>Anthony Awad — Software & AI Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<script src="puzzle.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell masthead">
+  <a class="identity" href="./"><span class="monogram" aria-hidden="true">AA</span> Anthony Awad</a>
+  <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#now">Now</a><a href="#about">About</a><a href="https://github.com/anthonyawad-ny">GitHub ↗</a></nav>
+</header>
+<main id="main" class="shell">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow">Computer Science · AI · New York</p>
+      <h1 id="hero-title">Hey, I’m<br><em>Anthony Awad.</em></h1>
+      <p class="intro">I’m a computer science senior at NYIT. I like building things that let me see an idea work end to end, from a marketplace API to an algorithm you can watch solve a puzzle.</p>
+      <div class="actions"><a class="button primary" href="#work">Explore my work ↓</a><a class="button secondary" href="anthony-awad-projects.txt" download>Download project overview</a></div>
+    </div>
+    <aside class="hero-profile" aria-label="At a glance">
+      <div class="profile-mark" aria-hidden="true">AA<span></span></div>
+      <dl>
+        <div><dt>Studying</dt><dd>Computer Science at NYIT</dd></div>
+        <div><dt>Building</dt><dd>Fixly, a services marketplace</dd></div>
+        <div><dt>Exploring</dt><dd>Quant development</dd></div>
+      </dl>
+    </aside>
+  </section>
+
+  <section class="now" id="now" aria-labelledby="now-title">
+    <div><p class="eyebrow">What I’m up to</p><h2 id="now-title">Right now</h2></div>
+    <article><h3>Building Fixly</h3><p>I work on the backend for my senior team’s services marketplace, including how the mobile app talks to the API.</p><a class="text-link" href="#fixly">See the request flow ↓</a></article>
+    <article><h3>Learning the finance side</h3><p>I’m heading to Dow Jones for a Summer 2027 internship in Financial Planning and Advising. I’m also exploring how to test trading ideas with historical data.</p></article>
+  </section>
+
+  <section id="work" class="work" aria-labelledby="work-title">
+    <p class="eyebrow">Software, algorithms, and AI</p><h2 id="work-title">Things I’ve built</h2>
+    <article class="feature" id="fixly">
+      <div class="feature-copy">
+        <p class="eyebrow">Senior project · Backend engineering</p>
+        <h3>Fixly</h3>
+        <p>A two-sided marketplace that connects customers with service providers. I work on the backend and API specification.</p>
+        <p>For our proof of concept, I built the FastAPI endpoint that reads a database record and returns it to the mobile app.</p>
+        <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>SQL</li></ul>
+      </div>
+      <figure class="architecture">
+        <figcaption>Proof-of-concept request flow</figcaption>
+        <ol>
+          <li><strong>Mobile app</strong><span>Sends a request</span></li>
+          <li><strong>FastAPI endpoint</strong><span>Reads a database record</span></li>
+          <li><strong>Mobile app</strong><span>Displays the response</span></li>
+        </ol>
+      </figure>
+    </article>
+    <div class="project-grid">
+      <article class="project puzzle-project">
+        <div class="project-visual puzzle-visual">
+          <div id="board" class="board" role="img" aria-label="Sliding puzzle board"><span>1</span><span>2</span><span>3</span><span>4</span><span></span><span>6</span><span>7</span><span>5</span><span>8</span></div>
+          <div class="puzzle-controls">
+            <p id="move-status" aria-live="polite">Move 0 of 2</p>
+            <button type="button" id="next-move">Next move →</button>
+          </div>
+        </div>
+        <div class="project-copy">
+          <p class="eyebrow">Algorithms · Python</p>
+          <h3>8-Puzzle Solver</h3>
+          <p>I worked on the Python solver for a sliding-tile puzzle visualizer. It uses A* with Manhattan distance to find a shortest solution, then the visualizer plays it back move by move. Try a two-move example above.</p>
+          <a class="text-link" href="https://github.com/anthonyawad-ny/csci355-8-puzzle-solver">View source on GitHub ↗</a>
+        </div>
+      </article>
+      <article class="project research-project">
+        <div class="project-visual research-visual"><ol aria-label="Planned research workflow"><li>Define a trading rule</li><li>Test it on historical data</li><li>Evaluate the results</li></ol></div>
+        <div class="project-copy">
+          <p class="eyebrow">Trading research · In progress</p>
+          <h3>AI Trading Intelligence</h3>
+          <p>I’m exploring how to turn price patterns, order flow, and liquidity concepts into rules I can test on historical market data.</p>
+        </div>
+      </article>
+      <article class="project compact"><div class="project-copy">
+        <p class="eyebrow">Conversational AI · Discord</p><h3>The Imitation Game</h3>
+        <p>Our team built an experiment inspired by Alan Turing’s imitation game using Discord and Gemini. I set up the repo, wrote prompts, contributed to shared code, and helped test and debug the bot.</p>
+      </div></article>
+      <article class="project compact"><div class="project-copy">
+        <p class="eyebrow">Web development · Small business</p><h3>WebCareSolutions</h3>
+        <p>I started a web design and maintenance business to help small businesses launch websites and keep them up to date.</p>
+        <a class="text-link" href="https://webcaresolutions.net">Visit WebCareSolutions ↗</a>
+      </div></article>
+    </div>
+  </section>
+
+  <section id="about" class="about" aria-labelledby="about-title">
+    <div><p class="eyebrow">A little more about me</p><h2 id="about-title">Beyond the code</h2></div>
+    <div><p>I study computer science at New York Institute of Technology with an AI concentration and a business minor. I’m interested in applied AI and quantitative development, especially the software behind trading and research tools.</p>
+    <p>I also serve as president of the NYIT Coptic Club. I enjoy bringing people together on campus, including for a recent collaboration with St. John’s Coptic Society.</p>
+    <a class="text-link" href="https://github.com/anthonyawad-ny">Find me on GitHub ↗</a></div>
+  </section>
+</main>
+<footer class="shell"><span>Anthony Awad · New York</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

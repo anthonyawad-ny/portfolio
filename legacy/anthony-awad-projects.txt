@@ -1,0 +1,25 @@
+Anthony Awad — Selected Projects
+New York Institute of Technology | Computer Science, AI concentration | Business minor
+GitHub: https://github.com/anthonyawad-ny
+
+Fixly
+Senior team project for a two-sided services marketplace. I work on backend development
+and the API specification. For the proof of concept, I built the FastAPI endpoint
+that reads a database record and returns it to the mobile app.
+
+8-Puzzle Solver
+I worked on the Python backend for a sliding-tile puzzle visualizer. The solver
+uses A* and Manhattan distance to find a shortest solution.
+Source: https://github.com/anthonyawad-ny/csci355-8-puzzle-solver
+
+AI Trading Intelligence — In progress
+I’m exploring how to turn price patterns, order flow, and liquidity concepts into
+rules I can test on historical market data.
+
+The Imitation Game
+Team-built Discord experiment inspired by Alan Turing’s imitation game. I set up
+the repository, wrote prompts, contributed to shared code, and tested and debugged the bot.
+
+WebCareSolutions
+I started a web design and maintenance business for small businesses.
+https://webcaresolutions.net

@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+*.key
+# Raw Higgsfield exports (keep only the optimized files in site/assets)
+raw-assets/

@@ -307,6 +307,7 @@ section { scroll-margin-top: 72px; }
 @keyframes blink { 50% { opacity: 1; transform: translateY(-2px); } }
 .checklist { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .checklist li { position: relative; padding: 12px 14px 12px 40px; border: 1px solid var(--line); border-radius: 12px; font-size: 15px; font-weight: 500; background: var(--card); }
+.p-link { margin: 22px 0 0; }
 .checklist li::before { content: "✓"; position: absolute; left: 14px; top: 11px; color: var(--data); font-weight: 600; }
 
 /* WebCareSolutions */

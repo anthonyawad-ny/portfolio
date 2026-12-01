@@ -19,6 +19,7 @@ rules I can test on historical market data.
 The Imitation Game
 Team-built Discord experiment inspired by Alan Turing’s imitation game. I set up
 the repository, wrote prompts, contributed to shared code, and tested and debugged the bot.
+Source: https://github.com/anthonyawad-ny/Project-1-The-Imitation-Game
 
 WebCareSolutions
 I started a web design and maintenance business for small businesses.

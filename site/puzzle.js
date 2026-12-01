@@ -138,6 +138,7 @@
   for (let t = 1; t <= 8; t++) {
     const el = document.createElement('span');
     el.className = 'tile';
+    el.style.setProperty('--n', t);
     el.innerHTML = `<b>${t}</b><i></i>`;
     boardEl.appendChild(el);
     tiles[t] = el;
@@ -172,11 +173,22 @@
 
   function stop() { clearInterval(timer); timer = null; }
 
+  function countUp(el, to) {
+    if (reduce.matches || to < 10) { el.textContent = to.toLocaleString(); return; }
+    const t0 = performance.now(), dur = 700;
+    const step = now => {
+      const p = Math.min(1, (now - t0) / dur);
+      el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))).toLocaleString();
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
   function load(start) {
     stop();
     const res = solve(start);
     path = res.path; step = 0;
-    $('r-nodes').textContent = res.expanded.toLocaleString();
+    countUp($('r-nodes'), res.expanded);
     $('p-status').firstChild.textContent = `Shortest solution: ${path.length - 1} moves. A* explored `;
     render();
   }

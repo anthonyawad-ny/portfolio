@@ -38,7 +38,7 @@
   /* ---- Optional Higgsfield loop: only when motion is allowed and the file exists. ---- */
   const video = document.querySelector('.hero-loop');
   function setupVideo() {
-    if (!video) return;
+    if (!video || !video.dataset.src) return;
     if (reduce.matches) { video.pause(); video.hidden = true; return; }
     if (!video.src) {
       video.src = video.dataset.src;

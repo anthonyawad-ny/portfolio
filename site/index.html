@@ -17,7 +17,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="styles.css">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 <script src="main.js" defer></script>
+<script src="effects.js" defer></script>
 <script src="puzzle.js" defer></script>
 </head>
 <body>
@@ -31,8 +33,12 @@
       <a href="#work">Work</a>
       <a href="#about">About</a>
       <a href="https://github.com/anthonyawad-ny" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch color theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z"/></svg>
+      </button>
     </nav>
   </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
 </header>
 
 <main id="main">
@@ -40,8 +46,8 @@
   <!-- ============ HERO ============ -->
   <section class="hero shell" aria-labelledby="hero-title">
     <div class="hero-copy">
-      <p class="kicker"><span class="dot" aria-hidden="true"></span> CS senior at NYIT · New York</p>
-      <h1 id="hero-title">Hey, I’m Anthony.<br><em>I like watching an idea work end&nbsp;to&nbsp;end.</em></h1>
+      <p class="kicker"><span class="dot" aria-hidden="true"></span> CS senior at NYIT · New York<span class="clock" hidden><span class="sep"> · </span><time id="nyc-time"></time></span></p>
+      <h1 id="hero-title">Hey, I’m <span class="avatar" aria-hidden="true"><img src="assets/about/headshot.jpg" alt="" onerror="this.parentNode.remove()"></span>Anthony.<br><em>I like watching an idea work end&nbsp;to&nbsp;end.</em></h1>
       <p class="lede">I’m a computer science senior at NYIT with an AI concentration and a business minor. I build backends, algorithms you can watch think, and small experiments that test whether an idea holds up, from a marketplace API to a puzzle solver to trading rules I want to check against real data.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#work">See my work <span aria-hidden="true">↓</span></a>
@@ -53,7 +59,8 @@
       <!-- Fallback art drawn in code. A Higgsfield still and loop (see README) layer on top when present. -->
       <svg class="hero-fallback" id="hero-fallback" viewBox="0 0 600 720" preserveAspectRatio="xMidYMid slice"></svg>
       <img class="hero-media" src="assets/hero/hero.jpg" alt="" decoding="async" fetchpriority="high" onerror="this.remove()">
-      <video class="hero-media hero-loop" data-src="assets/hero/hero-loop.mp4" muted loop playsinline preload="none" hidden></video>
+      <!-- Optional ambient loop: add assets/hero/hero-loop.mp4, then set data-src="assets/hero/hero-loop.mp4". -->
+      <video class="hero-media hero-loop" data-src="" muted loop playsinline preload="none" hidden></video>
       <figcaption class="hero-tag"><span>backend</span><span>applied&nbsp;AI</span><span>quant</span></figcaption>
     </figure>
 
@@ -64,6 +71,14 @@
       <div><dt>Leading</dt><dd>NYIT Coptic Club, president</dd></div>
     </dl>
   </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-label="Interests: backend engineering, applied AI, quantitative development, FastAPI, Python, A* search, API design, Discord bots, small-business web">
+    <div class="marquee-track" aria-hidden="true">
+      <span>Backend engineering</span><i>✦</i><span>Applied AI</span><i>✦</i><span>Quant development</span><i>✦</i><span>FastAPI</span><i>✦</i><span>Python</span><i>✦</i><span>A* search</span><i>✦</i><span>API design</span><i>✦</i><span>Discord bots</span><i>✦</i><span>Small-business web</span><i>✦</i>
+      <span>Backend engineering</span><i>✦</i><span>Applied AI</span><i>✦</i><span>Quant development</span><i>✦</i><span>FastAPI</span><i>✦</i><span>Python</span><i>✦</i><span>A* search</span><i>✦</i><span>API design</span><i>✦</i><span>Discord bots</span><i>✦</i><span>Small-business web</span><i>✦</i>
+    </div>
+  </div>
 
   <!-- ============ NOW ============ -->
   <section id="now" class="now" aria-labelledby="now-title">
@@ -103,7 +118,7 @@
     <div class="shell">
       <header class="section-head work-head">
         <p class="label">02 / Work</p>
-        <h2 id="work-title">Things I’ve <em>built</em></h2>
+        <h2 id="work-title">What I’ve been <em>building</em></h2>
       </header>
       <ol class="work-index" aria-label="Project index">
         <li><a href="#fixly"><span>01</span>Fixly<small>In progress</small></a></li>
@@ -314,6 +329,7 @@
         <a class="btn btn-primary" href="https://github.com/anthonyawad-ny" rel="noopener">github.com/anthonyawad-ny ↗</a>
         <a class="btn btn-ghost" href="anthony-awad-projects.txt" download>Project overview (.txt)</a>
       </div>
+      <p class="signoff">— Anthony</p>
     </div>
   </section>
 </main>

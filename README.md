@@ -44,7 +44,7 @@ See [`docs/higgsfield.md`](docs/higgsfield.md) for the art direction, prompts, a
 | File | Purpose | If missing |
 |---|---|---|
 | `site/assets/hero/hero.jpg` | Hero image | Code-drawn chart/graph art shows instead |
-| `site/assets/hero/hero-loop.mp4` | Ambient loop | Skipped. It never plays for reduced-motion users |
+| `site/assets/hero/hero-loop.mp4` | Ambient loop (opt-in: also set `data-src` on the `<video>` in `index.html`) | Skipped. It never plays for reduced-motion users |
 | `site/assets/about/headshot.jpg` | About photo | "AA" monogram shows instead |
 
 Credentials never go in this repo. `.gitignore` blocks `.env` files.

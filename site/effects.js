@@ -3,6 +3,7 @@
  * - No JS: the page is fully readable and static.
  * - prefers-reduced-motion: no reveals, splits, canvas, cursor, or tilt; theme switch is instant.
  * - Touch devices: no cursor ring, tilt, or magnetic buttons.
+ * - Cursor ring is subtle: it only shows (small, faint) over clickable elements.
  */
 (() => {
   const root = document.documentElement;
@@ -246,7 +247,7 @@
   }, { passive: true });
   document.addEventListener('pointerleave', () => { seen = false; ring.classList.remove('on'); });
   function loop() {
-    rx += (cx - rx) * 0.2; ry += (cy - ry) * 0.2;
+    rx += (cx - rx) * 0.35; ry += (cy - ry) * 0.35;
     ring.style.transform = `translate(${rx}px, ${ry}px)`;
     if (seen) requestAnimationFrame(loop);
   }

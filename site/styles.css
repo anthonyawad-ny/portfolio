@@ -513,13 +513,13 @@ nav { align-items: center; }
 .motion .signoff.reveal.shown { clip-path: inset(-10% -5% -10% 0); }
 
 /* ---------- Cursor ring ---------- */
+/* Subtle: hidden while moving around; a small, faint ring appears only over clickable things. */
 .cursor-ring {
-  position: fixed; left: 0; top: 0; width: 34px; height: 34px; margin: -17px 0 0 -17px; z-index: 200;
-  border: 1.5px solid var(--signal); border-radius: 50%; pointer-events: none; opacity: 0;
-  transition: opacity .25s, width .3s cubic-bezier(.2,.8,.2,1), height .3s cubic-bezier(.2,.8,.2,1), margin .3s cubic-bezier(.2,.8,.2,1), background .3s;
+  position: fixed; left: 0; top: 0; width: 18px; height: 18px; margin: -9px 0 0 -9px; z-index: 200;
+  border: 1px solid var(--signal); border-radius: 50%; pointer-events: none; opacity: 0;
+  transition: opacity .2s, width .25s cubic-bezier(.2,.8,.2,1), height .25s cubic-bezier(.2,.8,.2,1), margin .25s cubic-bezier(.2,.8,.2,1);
 }
-.cursor-ring.on { opacity: .9; }
-.cursor-ring.hover { width: 58px; height: 58px; margin: -29px 0 0 -29px; background: color-mix(in srgb, var(--signal) 14%, transparent); }
+.cursor-ring.on.hover { opacity: .45; width: 30px; height: 30px; margin: -15px 0 0 -15px; }
 
 /* Magnetic buttons use the independent translate property */
 .btn { transition: transform .15s, background .15s, color .15s, translate .3s cubic-bezier(.3,.7,.2,1); }

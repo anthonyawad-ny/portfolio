@@ -31,8 +31,9 @@ tools/                        ← local server and puzzle verifier
 
 ### Editing content
 
-- **"Now" section:** in `site/index.html`, find `<!-- ============ NOW ============ -->`. Update the list items and the `Updated <time>` date whenever things change.
-- **Projects:** each project is one `<article id="…">` in `site/index.html`. Keep the matching entry in the `work-index` list at the top of the Work section in sync.
+- **Hero buttons and Contact:** placeholders for Résumé (`site/assets/anthony-awad-resume.pdf`), LinkedIn, and email are in HTML comments next to the hero `.actions` and in the Contact section. Uncomment them once the real links exist.
+- **Selected work:** the three featured cards (`.featured`) and two compact links (`.also`) sit right below the hero. Each points to a case study, one `<article id="…">` in `site/index.html`. Keep the cards in sync with the articles.
+- **"Now" section:** find `<!-- ============ NOW (short) ============ -->`. Keep it to about four one-line items and update the `Updated <time>` date.
 - **Project overview download:** edit `site/anthony-awad-projects.txt`.
 - **Colors and fonts:** the variables at the top of `site/styles.css`.
 - **Puzzle presets:** `PRESETS` in `site/puzzle.js`. Run `npm test` after changing them and update the option labels in `index.html` to match the move counts it prints.

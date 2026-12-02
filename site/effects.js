@@ -67,8 +67,8 @@
   if (reduce) return; // everything below is motion
 
   /* ---------- Headline: words rise in ---------- */
-  const h1 = document.querySelector('.hero h1');
-  if (h1) {
+  const heads = [...document.querySelectorAll('.hero h1, .hero .tagline')];
+  if (heads.length) {
     let i = 0;
     const walk = node => {
       [...node.childNodes].forEach(n => {
@@ -94,17 +94,16 @@
         }
       });
     };
-    walk(h1);
-    h1.classList.add('split');
-    requestAnimationFrame(() => requestAnimationFrame(() => h1.classList.add('in')));
+    heads.forEach(h => { walk(h); h.classList.add('split'); });
+    requestAnimationFrame(() => requestAnimationFrame(() => heads.forEach(h => h.classList.add('in'))));
   }
 
   /* ---------- Scroll reveals (staggered) ---------- */
   const SEL = [
-    '.hero .lede', '.hero .actions', '.glance > div', '.section-head > *', '.now-list li', '.work-index li',
-    '.p-copy > *', '.flow', '.lab', '.notebook', '.turing', '.checklist li', '.p-webcare .shell',
-    '.portrait', '.about-copy > *', '.contact h2', '.contact p', '.contact .actions', '.signoff',
-  ].join(',');
+    '.hero .lede', '.hero .actions', '.section-head > *', '.featured > li', '.also > li', '.now-list li',
+    '.p-head > *', '.p-copy > *', '.flow', '.lab', '.http-pane', '.progress-board li', '.notebook', '.repo-card', '.checklist li',
+    '.p-webcare .browser', '.portrait', '.about-copy > *', '.contact h2', '.contact p', '.contact .actions', '.signoff',
+].join(',');
   const scrambleTargets = new WeakSet();
   if ('IntersectionObserver' in window) {
     const els = [...document.querySelectorAll(SEL)];

@@ -31,7 +31,7 @@ tools/                        ← local server and puzzle verifier
 
 ### Editing content
 
-- **Hero buttons and Contact:** placeholders for Résumé (`site/assets/anthony-awad-resume.pdf`), LinkedIn, and email are in HTML comments next to the hero `.actions` and in the Contact section. Uncomment them once the real links exist.
+- **Hero buttons and Contact:** LinkedIn, GitHub, and the contact email are plain links in the hero `.actions` and the Contact section. No résumé is posted on purpose.
 - **Selected work:** the three featured cards (`.featured`) and two compact links (`.also`) sit right below the hero. Each points to a case study, one `<article id="…">` in `site/index.html`. Keep the cards in sync with the articles.
 - **"Now" section:** find `<!-- ============ NOW (short) ============ -->`. Keep it to about four one-line items and update the `Updated <time>` date.
 - **Project overview download:** edit `site/anthony-awad-projects.txt`.
